@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+header{
+    width: 100%;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 35px;
+    position: fixed;
+    border-bottom: 1px solid black;
+}
+nav a{
+    text-decoration: none;
+    font-size: 25px;
+    color: orangered;
+    padding: 8px;
+    font-weight: 800;
+}
+
+p{
+    font-size: 25px;
+    font-weight: 800;
+}
+
+p span{
+    color: orangered;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+
+div img{
+    width: 100px;
+}
+
+.arabic{
+    font-size: larger;
+}

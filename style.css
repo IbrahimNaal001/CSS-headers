@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+        width: 100%;
+        background-color: #123456;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px 25px;
+        position: fixed;
+        top: 0;
+        left: 0;
+}
+header a img{
+    width: 55px;
+}
+header nav a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    margin: 2px;
+}
+header nav a:hover{
+    color: gray;
+}
+
+header button{
+    padding: 5px;
+    border-radius: 8px;
+    background-color: #123456;
+    color: white;
+    border-color: white;
+    cursor: pointer;
+
+}
+
+
+
